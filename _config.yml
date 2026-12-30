@@ -1,0 +1,7 @@
+title: LanDeck
+description: Low-latency Windows PC remote control from Android over local Wi-Fi
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
